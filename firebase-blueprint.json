@@ -1,0 +1,421 @@
+{
+  "entities": {
+    "BrandSettings": {
+      "title": "BrandSettings",
+      "description": "Global DWP Solutions brand, hero, and SEO configuration.",
+      "type": "object",
+      "properties": {
+        "brandName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "tagline": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "positioning": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "heroHeadline": { "type": "string", "minLength": 4, "maxLength": 200 },
+        "heroDescription": { "type": "string", "minLength": 10, "maxLength": 600 },
+        "aboutSummary": { "type": "string", "minLength": 10, "maxLength": 1200 },
+        "seoDefaultTitle": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "seoDefaultDescription": { "type": "string", "minLength": 10, "maxLength": 320 },
+        "footerCopyright": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "brandName",
+        "tagline",
+        "positioning",
+        "heroHeadline",
+        "heroDescription",
+        "aboutSummary",
+        "seoDefaultTitle",
+        "seoDefaultDescription",
+        "footerCopyright",
+        "updatedAt"
+      ]
+    },
+    "Solution": {
+      "title": "Solution",
+      "description": "Enterprise and digital solution offering.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$", "maxLength": 100 },
+        "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "category": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "shortDescription": { "type": "string", "minLength": 10, "maxLength": 400 },
+        "description": { "type": "string", "minLength": 10, "maxLength": 3000 },
+        "businessChallenges": { "type": "array", "maxLength": 12 },
+        "solutionApproach": { "type": "string", "maxLength": 2500 },
+        "capabilities": { "type": "array", "maxLength": 15 },
+        "relatedAppSlugs": { "type": "array", "maxLength": 10 },
+        "relatedProjectSlugs": { "type": "array", "maxLength": 10 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "iconKey": { "type": "string", "maxLength": 40 },
+        "accentStyle": { "type": "string", "enum": ["blue", "cyan", "green", "slate", "amber"] },
+        "seoTitle": { "type": "string", "maxLength": 140 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "featured": { "type": "boolean" },
+        "orderIndex": { "type": "number" },
+        "authorId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "slug",
+        "title",
+        "category",
+        "shortDescription",
+        "description",
+        "publicationStatus",
+        "visibility",
+        "featured",
+        "orderIndex",
+        "authorId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Application": {
+      "title": "Application",
+      "description": "Software application or prototype catalog entry.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$", "maxLength": 100 },
+        "name": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "category": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "categoryBadge": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "status": {
+          "type": "string",
+          "enum": ["Idea", "Planning", "Prototype", "Development", "Testing", "Completed", "Production", "Archived"]
+        },
+        "summary": { "type": "string", "minLength": 10, "maxLength": 400 },
+        "description": { "type": "string", "minLength": 10, "maxLength": 3500 },
+        "architectureOverview": { "type": "string", "maxLength": 3000 },
+        "capabilities": { "type": "array", "maxLength": 15 },
+        "technologies": { "type": "array", "maxLength": 16 },
+        "roleScope": { "type": "string", "maxLength": 500 },
+        "docUrl": { "type": "string", "maxLength": 500 },
+        "externalUrl": { "type": "string", "maxLength": 500 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "galleryUrls": { "type": "array", "maxLength": 8 },
+        "relatedProjectSlugs": { "type": "array", "maxLength": 8 },
+        "iconKey": { "type": "string", "maxLength": 40 },
+        "accentStyle": { "type": "string", "enum": ["blue", "cyan", "green", "slate", "amber", "red"] },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "featured": { "type": "boolean" },
+        "orderIndex": { "type": "number" },
+        "authorId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "slug",
+        "name",
+        "category",
+        "categoryBadge",
+        "status",
+        "summary",
+        "description",
+        "publicationStatus",
+        "visibility",
+        "featured",
+        "orderIndex",
+        "authorId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PortfolioProject": {
+      "title": "PortfolioProject",
+      "description": "Project case study record with clear ownership attribution.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$", "maxLength": 100 },
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "category": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "projectType": {
+          "type": "string",
+          "enum": ["Personal", "Collaborative", "Professional Contribution", "Confidential"]
+        },
+        "subtitle": { "type": "string", "maxLength": 100 },
+        "description": { "type": "string", "minLength": 10, "maxLength": 3000 },
+        "businessChallenge": { "type": "string", "maxLength": 2000 },
+        "solution": { "type": "string", "maxLength": 2000 },
+        "contribution": { "type": "string", "maxLength": 1500 },
+        "technologies": { "type": "array", "maxLength": 16 },
+        "timeline": { "type": "string", "maxLength": 120 },
+        "outcomes": { "type": "string", "maxLength": 1500 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "imageAlt": { "type": "string", "maxLength": 240 },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "featured": { "type": "boolean" },
+        "orderIndex": { "type": "number" },
+        "authorId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "slug",
+        "title",
+        "category",
+        "projectType",
+        "description",
+        "publicationStatus",
+        "visibility",
+        "featured",
+        "orderIndex",
+        "authorId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Technology": {
+      "title": "Technology",
+      "description": "Technology stack or enterprise platform entry.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$", "maxLength": 100 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "category": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "role": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 800 },
+        "iconKey": { "type": "string", "maxLength": 40 },
+        "highlight": { "type": "boolean" },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "orderIndex": { "type": "number" },
+        "authorId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "slug",
+        "name",
+        "category",
+        "role",
+        "publicationStatus",
+        "visibility",
+        "orderIndex",
+        "authorId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FounderProfile": {
+      "title": "FounderProfile",
+      "description": "Public profile for founder Dwi Prastanto (no private PII).",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "professionalTitle": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "positioningLine": { "type": "string", "maxLength": 240 },
+        "summary": { "type": "string", "minLength": 10, "maxLength": 1200 },
+        "bio": { "type": "string", "minLength": 10, "maxLength": 4000 },
+        "portraitUrl": { "type": "string", "maxLength": 500 },
+        "cvDownloadUrl": { "type": "string", "maxLength": 500 },
+        "skills": { "type": "array", "maxLength": 30 },
+        "expertiseAreas": { "type": "array", "maxLength": 20 },
+        "careerHistory": { "type": "array", "maxLength": 20 },
+        "education": { "type": "array", "maxLength": 10 },
+        "socialLinks": { "type": "array", "maxLength": 10 },
+        "showPrivateContact": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "fullName",
+        "professionalTitle",
+        "summary",
+        "bio",
+        "showPrivateContact",
+        "updatedAt"
+      ]
+    },
+    "FounderPrivateContact": {
+      "title": "FounderPrivateContact",
+      "description": "Private contact fields strictly isolated from public reads.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "maxLength": 180 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "location": { "type": "string", "maxLength": 140 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["updatedAt"]
+    },
+    "Article": {
+      "title": "Article",
+      "description": "Knowledge-sharing article in Insights.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$", "maxLength": 120 },
+        "title": { "type": "string", "minLength": 4, "maxLength": 200 },
+        "category": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "readTime": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "summary": { "type": "string", "minLength": 10, "maxLength": 500 },
+        "bodyParagraphs": { "type": "array", "maxLength": 40 },
+        "keyTakeaways": { "type": "array", "maxLength": 12 },
+        "tags": { "type": "array", "maxLength": 12 },
+        "seoTitle": { "type": "string", "maxLength": 140 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "featured": { "type": "boolean" },
+        "authorId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "slug",
+        "title",
+        "category",
+        "readTime",
+        "summary",
+        "publicationStatus",
+        "visibility",
+        "featured",
+        "authorId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "Public inquiry submission accessible only to administrators.",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 180 },
+        "company": { "type": "string", "maxLength": 140 },
+        "inquiryType": {
+          "type": "string",
+          "enum": [
+            "General Inquiry",
+            "Project Inquiry",
+            "Business Collaboration",
+            "Technology Consultation",
+            "Application Development"
+          ]
+        },
+        "message": { "type": "string", "minLength": 10, "maxLength": 4000 },
+        "status": { "type": "string", "enum": ["new", "in_review", "replied", "archived"] },
+        "adminNote": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fullName", "email", "inquiryType", "message", "status", "createdAt", "updatedAt"]
+    },
+    "MediaFile": {
+      "title": "MediaFile",
+      "description": "Media library entry storing safe image URL or compact asset reference.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "altText": { "type": "string", "maxLength": 240 },
+        "category": { "type": "string", "maxLength": 60 },
+        "url": { "type": "string", "minLength": 5, "maxLength": 500000 },
+        "mimeType": { "type": "string", "maxLength": 80 },
+        "sizeBytes": { "type": "number" },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "uploadedBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "url", "visibility", "uploadedBy", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable administrative mutation record.",
+      "type": "object",
+      "properties": {
+        "action": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "entityType": { "type": "string", "minLength": 2, "maxLength": 60 },
+        "entityId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "minLength": 2, "maxLength": 400 },
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 180 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["action", "entityType", "summary", "actorUid", "createdAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Delegated admin authorization document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 180 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["admin", "editor"] },
+        "addedBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "addedBy", "createdAt"]
+    },
+    "UserRecord": {
+      "title": "UserRecord",
+      "description": "Authenticated user account metadata isolated per owner/admin.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 180 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "lastLoginAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "lastLoginAt", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/brand_settings/{settingId}": {
+      "schema": { "$ref": "#/entities/BrandSettings" },
+      "description": "Global brand and hero settings (default document)."
+    },
+    "/solutions/{solutionId}": {
+      "schema": { "$ref": "#/entities/Solution" },
+      "description": "Enterprise and digital solutions catalog."
+    },
+    "/applications/{applicationId}": {
+      "schema": { "$ref": "#/entities/Application" },
+      "description": "Application directory with lifecycle statuses."
+    },
+    "/portfolio_projects/{projectId}": {
+      "schema": { "$ref": "#/entities/PortfolioProject" },
+      "description": "Portfolio case studies and ownership attribution."
+    },
+    "/technologies/{techId}": {
+      "schema": { "$ref": "#/entities/Technology" },
+      "description": "Categorized technology stack entries."
+    },
+    "/founder_profiles/{profileId}": {
+      "schema": { "$ref": "#/entities/FounderProfile" },
+      "description": "Public founder profile data."
+    },
+    "/founder_profiles/{profileId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/FounderPrivateContact" },
+      "description": "Isolated private founder contact info."
+    },
+    "/articles/{articleId}": {
+      "schema": { "$ref": "#/entities/Article" },
+      "description": "Insights knowledge-sharing articles."
+    },
+    "/contact_messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ContactMessage" },
+      "description": "Visitor contact inquiries (admin read only)."
+    },
+    "/media_files/{mediaId}": {
+      "schema": { "$ref": "#/entities/MediaFile" },
+      "description": "Media library metadata and image references."
+    },
+    "/audit_logs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Immutable administrative audit logs."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Privileged admin UID registry."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserRecord" },
+      "description": "Signed-in user metadata isolated per owner/admin."
+    }
+  }
+}

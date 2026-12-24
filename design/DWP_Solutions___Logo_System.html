@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DWP Solutions — Logo System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="269bd22a242f539e===../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#101828',
+        'electric-blue': '#2563EB',
+        'cyan-accent': '#06B6D4',
+        'dark-section': '#0B1220',
+        'light-canvas': '#F8FAFC',
+        'slate-ink': '#1E293B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'info': '#00687A',
+        'on-info': '#FFFFFF',
+        'info-container': '#D8F6FF',
+        'on-info-container': '#001F26',
+        'light-primary': '#101828',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBE2F9',
+        'light-on-primary-container': '#101828',
+        'light-secondary': '#2563EB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00174B',
+        'light-tertiary': '#00687A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D8F6FF',
+        'light-on-tertiary-container': '#001F26',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#1E293B',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#2563EB',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#002A78',
+        'dark-on-primary-container': '#DBE1FF',
+        'dark-secondary': '#4CD7F6',
+        'dark-on-secondary': '#001F26',
+        'dark-secondary-container': '#003640',
+        'dark-on-secondary-container': '#D8F6FF',
+        'dark-tertiary': '#618BFF',
+        'dark-on-tertiary': '#00174B',
+        'dark-tertiary-container': '#002A78',
+        'dark-on-tertiary-container': '#DBE1FF',
+        'dark-surface': '#0B1220',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-container-lowest': '#080D18',
+        'dark-surface-container-low': '#101828',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#293041',
+        'dark-on-surface-variant': '#A3ABC0',
+        'dark-outline': '#6F778B',
+        'dark-outline-variant': '#293041',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-dark-section text-dark-on-surface font-body antialiased p-gutter-lg">
+  <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+      <div>
+        <span class="font-mono text-mono-sm text-cyan-accent uppercase">Brand Identity System</span>
+        <h1 class="font-headline text-headline-lg text-dark-on-surface">DWP SOLUTIONS — Geometric Monogram &amp; Logo Variations</h1>
+      </div>
+      <span class="font-mono text-mono-sm text-dark-on-surface-variant">Technology That Connects. Solutions That Transform.</span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+      <!-- 1. Primary Horizontal Logo (Dark) -->
+      <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+        <span class="font-mono text-mono-sm text-cyan-accent">01 / Primary Horizontal (Dark)</span>
+        <div class="flex items-center gap-gutter-md py-gutter-md">
+          <svg class="w-11 h-11 text-dark-on-surface shrink-0" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"></path>
+            <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#06B6D4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-dark-on-surface tracking-tight leading-none">DWP SOLUTIONS</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant mt-1">ENTERPRISE &amp; DIGITAL SYSTEMS</span>
+          </div>
+        </div>
+        <span class="font-body text-body-sm text-dark-on-surface-variant">Primary navigation &amp; corporate headers</span>
+      </div>
+
+      <!-- 2. Light Background Version -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+        <span class="font-mono text-mono-sm text-light-secondary">02 / Light Background Version</span>
+        <div class="flex items-center gap-gutter-md py-gutter-md">
+          <svg class="w-11 h-11 text-deep-navy shrink-0" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"></path>
+            <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-deep-navy tracking-tight leading-none">DWP SOLUTIONS</span>
+            <span class="font-mono text-mono-sm text-light-outline mt-1">ENTERPRISE &amp; DIGITAL SYSTEMS</span>
+          </div>
+        </div>
+        <span class="font-body text-body-sm text-light-on-surface-variant">Light-mode UI, documents &amp; print</span>
+      </div>
+
+      <!-- 3. Stacked Logo -->
+      <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <span class="font-mono text-mono-sm text-cyan-accent">03 / Stacked Lockup</span>
+        <div class="flex flex-col items-center text-center gap-gutter-sm py-gutter-sm">
+          <svg class="w-14 h-14 text-dark-on-surface" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"></path>
+            <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#06B6D4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="font-headline text-title-lg text-dark-on-surface">DWP SOLUTIONS</span>
+          <span class="font-mono text-mono-sm text-cyan-accent">DWI PRASTANTO</span>
+        </div>
+        <span class="font-body text-body-sm text-dark-on-surface-variant">Presentations &amp; brand cover slides</span>
+      </div>
+
+      <!-- 4. Standalone Symbol -->
+      <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <span class="font-mono text-mono-sm text-cyan-accent">04 / Standalone DWP Symbol</span>
+        <div class="flex items-center justify-center py-gutter-md">
+          <div class="w-20 h-20 rounded-lg bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center">
+            <svg class="w-12 h-12 text-dark-on-surface" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"></path>
+              <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#06B6D4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <span class="font-body text-body-sm text-dark-on-surface-variant">Connected D-W-P geometric integration mark</span>
+      </div>
+
+      <!-- 5. Monochrome Version -->
+      <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <span class="font-mono text-mono-sm text-dark-on-surface-variant">05 / Monochrome Version</span>
+        <div class="flex items-center gap-gutter-md py-gutter-md">
+          <svg class="w-11 h-11 text-dark-on-surface shrink-0" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"></path>
+            <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-dark-on-surface tracking-tight leading-none">DWP SOLUTIONS</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant mt-1">SINGLE-INK MARK</span>
+          </div>
+        </div>
+        <span class="font-body text-body-sm text-dark-on-surface-variant">Single-color embossing &amp; watermarks</span>
+      </div>
+
+      <!-- 6. Favicon / App Icon -->
+      <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <span class="font-mono text-mono-sm text-cyan-accent">06 / Favicon &amp; App Icons</span>
+        <div class="flex items-end justify-center gap-gutter-lg py-gutter-md">
+          <div class="w-16 h-16 rounded-md bg-deep-navy border border-electric-blue flex items-center justify-center">
+            <svg class="w-10 h-10 text-dark-on-surface" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"></path>
+              <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#06B6D4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <div class="w-10 h-10 rounded bg-electric-blue flex items-center justify-center">
+            <svg class="w-6 h-6 text-dark-on-primary" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"></path>
+              <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#06B6D4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <div class="w-6 h-6 rounded-sm bg-deep-navy border border-cyan-accent flex items-center justify-center">
+            <svg class="w-4 h-4 text-dark-on-surface" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"></path>
+              <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#06B6D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <span class="font-body text-body-sm text-dark-on-surface-variant">64px app tile, 32px &amp; 16px browser favicons</span>
+      </div>
+    </div>
+  </div>
+
+
+</body></html>

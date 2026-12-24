@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand Tokens */
+  --color-deep-navy: #101828;
+  --color-electric-blue: #2563EB;
+  --color-cyan-accent: #06B6D4;
+
+  /* Semantic Status Colors */
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+
+  --color-info: #00687A;
+  --color-on-info: #FFFFFF;
+  --color-info-container: #D8F6FF;
+  --color-on-info-container: #001F26;
+
+  /* Adaptive Semantic Surface Tokens (mapped to CSS vars for Light + Dark parity) */
+  --color-dark-section: var(--dwp-canvas);
+  --color-dark-surface: var(--dwp-canvas);
+  --color-dark-surface-container-lowest: var(--dwp-surface-lowest);
+  --color-dark-surface-container-low: var(--dwp-surface-low);
+  --color-dark-surface-container: var(--dwp-surface);
+  --color-dark-surface-container-high: var(--dwp-surface-high);
+  --color-dark-on-surface: var(--dwp-ink);
+  --color-dark-on-surface-variant: var(--dwp-ink-muted);
+  --color-dark-outline: var(--dwp-outline);
+  --color-dark-outline-variant: var(--dwp-border);
+  --color-dark-on-primary: #FFFFFF;
+
+  /* Explicit Light Showcase Tokens */
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-outline-variant: #CBD5E1;
+  --color-light-secondary: #2563EB;
+  --color-light-outline: #64748B;
+  --color-light-on-surface-variant: #475569;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Inter", "DM Sans", system-ui, sans-serif;
+  --font-label: "Inter", "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --dwp-canvas: #F8FAFC;
+  --dwp-surface-lowest: #FFFFFF;
+  --dwp-surface-low: #FFFFFF;
+  --dwp-surface: #F1F5F9;
+  --dwp-surface-high: #E2E8F0;
+  --dwp-ink: #101828;
+  --dwp-ink-muted: #475569;
+  --dwp-outline: #64748B;
+  --dwp-border: #CBD5E1;
+}
+
+.dark {
+  color-scheme: dark;
+  --dwp-canvas: #0B1220;
+  --dwp-surface-lowest: #080D18;
+  --dwp-surface-low: #101828;
+  --dwp-surface: #1E293B;
+  --dwp-surface-high: #293041;
+  --dwp-ink: #F8FAFC;
+  --dwp-ink-muted: #A3ABC0;
+  --dwp-outline: #6F778B;
+  --dwp-border: #293041;
+}
+
+@layer base {
+  html {
+    background-color: var(--dwp-canvas);
+    color: var(--dwp-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--dwp-canvas);
+    color: var(--dwp-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.orbit-ring-slow {
+  animation: dwp-orbit-spin 42s linear infinite;
+}
+
+.orbit-ring-reverse {
+  animation: dwp-orbit-spin-rev 56s linear infinite;
+}
+
+@keyframes dwp-orbit-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes dwp-orbit-spin-rev {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.panel-enter {
+  animation: dwp-panel-enter 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes dwp-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

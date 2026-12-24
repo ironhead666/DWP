@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights – DWP Solutions</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="269bd22a242f539e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#101828',
+        'electric-blue': '#2563EB',
+        'cyan-accent': '#06B6D4',
+        'dark-section': '#0B1220',
+        'light-canvas': '#F8FAFC',
+        'slate-ink': '#1E293B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'info': '#00687A',
+        'on-info': '#FFFFFF',
+        'info-container': '#D8F6FF',
+        'on-info-container': '#001F26',
+        'light-primary': '#101828',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBE2F9',
+        'light-on-primary-container': '#101828',
+        'light-secondary': '#2563EB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00174B',
+        'light-tertiary': '#00687A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D8F6FF',
+        'light-on-tertiary-container': '#001F26',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#1E293B',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#2563EB',
+        'dark-on-primary': '#FFFFFF',
+        'dark-primary-container': '#002A78',
+        'dark-on-primary-container': '#DBE1FF',
+        'dark-secondary': '#4CD7F6',
+        'dark-on-secondary': '#001F26',
+        'dark-secondary-container': '#003640',
+        'dark-on-secondary-container': '#D8F6FF',
+        'dark-tertiary': '#618BFF',
+        'dark-on-tertiary': '#00174B',
+        'dark-tertiary-container': '#002A78',
+        'dark-on-tertiary-container': '#DBE1FF',
+        'dark-surface': '#0B1220',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-container-lowest': '#080D18',
+        'dark-surface-container-low': '#101828',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#293041',
+        'dark-on-surface-variant': '#A3ABC0',
+        'dark-outline': '#6F778B',
+        'dark-outline-variant': '#293041',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-section text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared DWP Solutions Corporate Header -->
+    <header class="sticky top-0 z-40 bg-dark-section border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home-v2/DwiPrastantoHomeV2.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent rounded shrink-0">
+          <span class="w-9 h-9 rounded bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface">
+            <svg class="w-6 h-6" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 9H11.5C15.642 9 19 12.358 19 16.5V23.5C19 27.642 15.642 31 11.5 31H4V9Z" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"></path>
+              <path d="M12.5 15L16.5 26L20.5 17L24.5 26L28.5 15" stroke="#06B6D4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M27.5 9H33.5C36.261 9 38.5 11.239 38.5 14C38.5 16.761 36.261 19 33.5 19H27.5V31" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span class="flex flex-col">
+            <span class="font-headline text-title-md text-dark-on-surface leading-tight" data-design-text-token="title-md">DWP SOLUTIONS</span>
+            <span class="font-mono text-mono-sm text-dark-on-surface-variant leading-tight" data-design-text-token="mono-sm">By Dwi Prastanto</span>
+          </span>
+        </a>
+
+        <nav class="hidden xl:flex items-center gap-gutter-xs" aria-label="Primary Navigation">
+          <a href="../home-v2/DwiPrastantoHomeV2.html" class="px-gutter-sm py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../solutions/Solutions.html" class="px-gutter-sm py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Solutions</a>
+          <a href="../applications-v2/ApplicationsCatalogV2.html" class="px-gutter-sm py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Applications</a>
+          <a href="../portfolio/PortfolioShowcase.html" class="px-gutter-sm py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Portfolio</a>
+          <a href="../expertise/Expertise.html" class="px-gutter-sm py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Technology</a>
+          <a href="../about/AboutMe.html" class="px-gutter-sm py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="../insights/Insights.html" class="px-gutter-sm py-gutter-sm rounded bg-dark-surface-container text-dark-on-surface font-label text-label-lg" data-design-text-token="label-lg" aria-current="page">Insights</a>
+          <a href="../contact/Contact.html" class="px-gutter-sm py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../contact/Contact.html" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-gutter-sm min-h-10 rounded-full bg-cyan-accent text-deep-navy hover:bg-electric-blue hover:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">
+            Start a Project
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="xl:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md">
+        <nav class="flex flex-col gap-gutter-xs" aria-label="Mobile Navigation">
+          <a href="../home-v2/DwiPrastantoHomeV2.html" class="px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg" data-design-text-token="label-lg">Home</a>
+          <a href="../solutions/Solutions.html" class="px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg" data-design-text-token="label-lg">Solutions</a>
+          <a href="../applications-v2/ApplicationsCatalogV2.html" class="px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg" data-design-text-token="label-lg">Applications</a>
+          <a href="../portfolio/PortfolioShowcase.html" class="px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg" data-design-text-token="label-lg">Portfolio</a>
+          <a href="../expertise/Expertise.html" class="px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg" data-design-text-token="label-lg">Technology</a>
+          <a href="../about/AboutMe.html" class="px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg" data-design-text-token="label-lg">About</a>
+          <a href="../insights/Insights.html" class="px-gutter-md py-gutter-sm rounded bg-dark-surface-container text-dark-on-surface font-label text-label-lg" data-design-text-token="label-lg">Insights</a>
+          <a href="../contact/Contact.html" class="px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg" data-design-text-token="label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-lg py-section-sm flex flex-col gap-gutter-xl">
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-mono text-mono-sm text-cyan-accent uppercase" data-design-text-token="mono-sm">Knowledge Sharing</span>
+        <h1 class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface" data-design-text-token="display-md">Engineering Insights &amp; Articles</h1>
+        <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+          Practical notes on SAP ERP integration, manufacturing telemetry, warehouse modernization, LIMS workflows, ITSM governance, and full-stack business applications.
+        </p>
+      </section>
+
+      <!-- Topic Filter Pills -->
+      <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter insights by topic">
+        <button type="button" data-topic="all" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-cyan-accent text-deep-navy font-label text-label-sm cursor-pointer">All Topics</button>
+        <button type="button" data-topic="SAP" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm cursor-pointer">SAP &amp; ERP</button>
+        <button type="button" data-topic="Manufacturing" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm cursor-pointer">Manufacturing</button>
+        <button type="button" data-topic="WMS" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm cursor-pointer">Warehouse</button>
+        <button type="button" data-topic="LIMS" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm cursor-pointer">Laboratory</button>
+        <button type="button" data-topic="ITSM" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm cursor-pointer">ITSM</button>
+        <button type="button" data-topic="AppDev" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm cursor-pointer">App Development</button>
+        <button type="button" data-topic="DX" class="topic-pill px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-sm cursor-pointer">Digital Transformation</button>
+      </div>
+
+      <!-- 7 Articles Grid -->
+      <section aria-label="Technology Articles" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+        <article class="insight-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md" data-topic="SAP">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-cyan-accent">SAP &amp; ERP</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">6 min read</span>
+            </div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Bridging SAP PP Order Confirmations with Shop-Floor APIs</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Architectural patterns for validating production quantities and eliminating 24-hour spreadsheet lag between plant lines and ERP.
+            </p>
+          </div>
+          <a href="../portfolio/PortfolioShowcase.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-accent hover:underline" data-design-text-token="label-md">Read Summary <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="insight-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md" data-topic="Manufacturing">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-cyan-accent">Manufacturing Technology</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">5 min read</span>
+            </div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Designing Actionable OEE &amp; Downtime Dashboards for Plant Teams</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              How to structure availability, performance, and quality metrics in MES interfaces so shift leads can act immediately.
+            </p>
+          </div>
+          <a href="../solutions/Solutions.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-accent hover:underline" data-design-text-token="label-md">Read Summary <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="insight-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md" data-topic="WMS">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-cyan-accent">Warehouse Systems</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">4 min read</span>
+            </div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Eliminating Cycle-Count Drift with Mobile Barcode Validation</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Practical lessons from replacing manual bin-transfer spreadsheets with real-time barcode verification and PostgreSQL audit trails.
+            </p>
+          </div>
+          <a href="../portfolio/PortfolioShowcase.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-accent hover:underline" data-design-text-token="label-md">Read Summary <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="insight-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md" data-topic="LIMS">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-cyan-accent">Laboratory Systems</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">5 min read</span>
+            </div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Aligning LIMS Batch Release Workflows with SAP QM</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Structuring sample intake, test specification checks, and COA approval gates to keep quality assurance traceable.
+            </p>
+          </div>
+          <a href="../solutions/Solutions.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-accent hover:underline" data-design-text-token="label-md">Read Summary <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="insight-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md" data-topic="ITSM">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-cyan-accent">IT Service Management</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">6 min read</span>
+            </div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">SLA Governance &amp; CMDB Modeling for Plant &amp; Enterprise IT</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              How unified ticket triage, Microsoft Entra ID RBAC, and normalized asset schemas bring clarity to IT operations.
+            </p>
+          </div>
+          <a href="../portfolio/PortfolioShowcase.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-accent hover:underline" data-design-text-token="label-md">Read Summary <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="insight-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md" data-topic="AppDev">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-cyan-accent">Application Development</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">5 min read</span>
+            </div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">FastAPI + Next.js + SQL Server: A Pragmatic Enterprise Stack</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Why typed Python APIs paired with modern React interfaces accelerate internal business tool delivery.
+            </p>
+          </div>
+          <a href="../applications-v2/ApplicationsCatalogV2.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-accent hover:underline" data-design-text-token="label-md">Read Summary <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></a>
+        </article>
+
+        <article class="insight-card h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md lg:col-span-3" data-topic="DX">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-cyan-accent">Digital Transformation</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant">7 min read</span>
+            </div>
+            <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Connecting IT Architecture with Real Manufacturing &amp; Business Requirements</h2>
+            <p class="font-body text-body-sm text-dark-on-surface-variant max-w-prose" data-design-text-token="body-sm">
+              Digital transformation succeeds when software mirrors operational reality. By mapping floor workflows before writing code, DWP Solutions delivers systems teams actually adopt.
+            </p>
+          </div>
+          <a href="../contact/Contact.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-cyan-accent hover:underline" data-design-text-token="label-md">Discuss With Founder <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></a>
+        </article>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-dark-outline-variant bg-dark-section mt-section-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex flex-col sm:flex-row items-center gap-gutter-sm text-center sm:text-left">
+          <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">© 2026 DWP Solutions • Dwi Prastanto. All Rights Reserved.</span>
+          <span class="hidden sm:inline text-dark-outline-variant" aria-hidden="true">•</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Engineering Digital Solutions. Delivering Business Value.</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../solutions/Solutions.html" class="font-label text-label-md text-dark-on-surface-variant hover:text-cyan-accent" data-design-text-token="label-md">Solutions</a>
+          <a href="../applications-v2/ApplicationsCatalogV2.html" class="font-label text-label-md text-dark-on-surface-variant hover:text-cyan-accent" data-design-text-token="label-md">Applications</a>
+          <a href="../contact/Contact.html" class="font-label text-label-md text-dark-on-surface-variant hover:text-cyan-accent" data-design-text-token="label-md">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) { mobileMenu.removeAttribute('hidden'); menuBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileMenu.setAttribute('hidden', ''); menuBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+
+      var pills = document.querySelectorAll('.topic-pill');
+      var cards = document.querySelectorAll('.insight-card');
+      pills.forEach(function (p) {
+        p.addEventListener('click', function () {
+          var t = p.getAttribute('data-topic');
+          pills.forEach(function (x) {
+            x.classList.remove('bg-cyan-accent', 'text-deep-navy');
+            x.classList.add('bg-dark-surface-container', 'text-dark-on-surface-variant', 'border', 'border-dark-outline-variant');
+          });
+          p.classList.add('bg-cyan-accent', 'text-deep-navy');
+          p.classList.remove('bg-dark-surface-container', 'text-dark-on-surface-variant', 'border', 'border-dark-outline-variant');
+          cards.forEach(function (c) {
+            if (t === 'all' || c.getAttribute('data-topic') === t) c.removeAttribute('hidden');
+            else c.setAttribute('hidden', '');
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

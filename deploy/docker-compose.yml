@@ -1,0 +1,16 @@
+services:
+  dwp-web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: dwp-solutions-web
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

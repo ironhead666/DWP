@@ -1,0 +1,6 @@
+{
+  "name": "DWP Solutions",
+  "description": "Enterprise technology and digital solutions platform founded by Dwi Prastanto — connecting SAP ERP, manufacturing systems, and custom business applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
