@@ -38,7 +38,7 @@ export const SolutionsPage: React.FC = () => {
           <Link
             key={item.id}
             to={`/solutions/${item.slug}`}
-            className="group bg-dark-surface-container-low border border-dark-outline-variant hover:border-cyan-accent rounded-xl p-6 flex flex-col justify-between gap-5 transition-colors"
+            className="dwp-spotlight-card group bg-dark-surface-container-low border border-dark-outline-variant hover:border-cyan-accent rounded-xl p-6 flex flex-col justify-between gap-5"
           >
             <div className="flex flex-col gap-3">
               <div className="flex items-center justify-between gap-2">

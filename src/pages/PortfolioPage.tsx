@@ -106,7 +106,7 @@ export const PortfolioPage: React.FC = () => {
             <Link
               key={proj.id}
               to={`/portfolio/${proj.slug}`}
-              className="group bg-dark-surface-container-low border border-dark-outline-variant hover:border-cyan-accent rounded-xl overflow-hidden flex flex-col justify-between transition-colors"
+              className="dwp-spotlight-card group bg-dark-surface-container-low border border-dark-outline-variant hover:border-cyan-accent rounded-xl overflow-hidden flex flex-col justify-between"
             >
               <div className="aspect-[16/9] w-full overflow-hidden border-b border-dark-outline-variant bg-dark-surface-container">
                 <ImageWithFallback

@@ -111,11 +111,15 @@
 }
 
 .orbit-ring-slow {
-  animation: dwp-orbit-spin 42s linear infinite;
+  animation: dwp-orbit-spin 36s linear infinite;
 }
 
 .orbit-ring-reverse {
-  animation: dwp-orbit-spin-rev 56s linear infinite;
+  animation: dwp-orbit-spin-rev 48s linear infinite;
+}
+
+.orbit-ring-fast {
+  animation: dwp-orbit-spin 22s linear infinite;
 }
 
 @keyframes dwp-orbit-spin {
@@ -128,17 +132,237 @@
   to { transform: rotate(0deg); }
 }
 
-.panel-enter {
-  animation: dwp-panel-enter 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+/* Gentle floating badges & halo */
+.dwp-float-a {
+  animation: dwp-float-y 5.5s ease-in-out infinite;
 }
+
+.dwp-float-b {
+  animation: dwp-float-y 6.8s ease-in-out -2.1s infinite;
+}
+
+.dwp-float-c {
+  animation: dwp-float-y 6.1s ease-in-out -3.6s infinite;
+}
+
+.dwp-float-d {
+  animation: dwp-float-y 7.2s ease-in-out -1.2s infinite;
+}
+
+@keyframes dwp-float-y {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+/* Ambient blueprint grid background */
+.dwp-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(6, 182, 212, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 182, 212, 0.09) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 75% 70% at 50% 35%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 35%, #000 35%, transparent 100%);
+  animation: dwp-grid-drift 18s linear infinite;
+}
+
+:root:not(.dark) .dwp-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.08) 1px, transparent 1px);
+}
+
+@keyframes dwp-grid-drift {
+  from { background-position: 0 0; }
+  to { background-position: 48px 48px; }
+}
+
+/* Slow drifting aurora energy orbs */
+.dwp-aurora-orb {
+  animation: dwp-aurora-drift 14s ease-in-out infinite alternate;
+}
+
+.dwp-aurora-orb-delayed {
+  animation: dwp-aurora-drift-rev 18s ease-in-out infinite alternate;
+}
+
+@keyframes dwp-aurora-drift {
+  0% { transform: translate(0px, 0px) scale(1); opacity: 0.55; }
+  50% { transform: translate(28px, -18px) scale(1.08); opacity: 0.78; }
+  100% { transform: translate(-18px, 22px) scale(0.96); opacity: 0.52; }
+}
+
+@keyframes dwp-aurora-drift-rev {
+  0% { transform: translate(0px, 0px) scale(1.04); opacity: 0.45; }
+  50% { transform: translate(-24px, 20px) scale(0.95); opacity: 0.68; }
+  100% { transform: translate(22px, -16px) scale(1.08); opacity: 0.48; }
+}
+
+/* Holographic diagonal scan sweep inside core DWP tile */
+.dwp-scan-beam {
+  position: relative;
+  overflow: hidden;
+}
+
+.dwp-scan-beam::after {
+  content: "";
+  position: absolute;
+  inset: -60%;
+  background: linear-gradient(
+    115deg,
+    transparent 40%,
+    rgba(6, 182, 212, 0.22) 48%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(37, 99, 235, 0.16) 52%,
+    transparent 60%
+  );
+  transform: translateX(-120%) rotate(8deg);
+  animation: dwp-sheen-sweep 5.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  pointer-events: none;
+}
+
+@keyframes dwp-sheen-sweep {
+  0% { transform: translateX(-110%) rotate(8deg); }
+  38%, 100% { transform: translateX(110%) rotate(8deg); }
+}
+
+/* Breathing energy halo behind brand monogram */
+.dwp-core-halo {
+  animation: dwp-halo-breath 4.6s ease-in-out infinite;
+}
+
+@keyframes dwp-halo-breath {
+  0%, 100% { transform: scale(0.96); opacity: 0.4; }
+  50% { transform: scale(1.1); opacity: 0.72; }
+}
+
+/* Subtle futuristic spotlight card following pointer */
+.dwp-spotlight-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 280ms ease,
+    box-shadow 280ms ease;
+}
+
+.dwp-spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(6, 182, 212, 0.14),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 280ms ease;
+  pointer-events: none;
+}
+
+.dwp-spotlight-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px -12px rgba(6, 182, 212, 0.25);
+}
+
+.dwp-spotlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Animated button sheen for primary futuristic CTA */
+.dwp-btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.dwp-btn-sheen::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.38),
+    transparent
+  );
+  transition: left 550ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.dwp-btn-sheen:hover::after {
+  left: 140%;
+}
+
+/* Scroll reveal utility */
+.dwp-reveal {
+  opacity: 0;
+  transition:
+    opacity 620ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.dwp-reveal-up { transform: translateY(20px); }
+.dwp-reveal-left { transform: translateX(-20px); }
+.dwp-reveal-right { transform: translateX(20px); }
+.dwp-reveal-scale { transform: scale(0.95); }
+
+.dwp-reveal.dwp-reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Page & Hero entrance choreography */
+.panel-enter {
+  animation: dwp-panel-enter 320ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.dwp-hero-item {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: dwp-panel-enter 640ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.dwp-hero-delay-1 { animation-delay: 80ms; }
+.dwp-hero-delay-2 { animation-delay: 160ms; }
+.dwp-hero-delay-3 { animation-delay: 240ms; }
+.dwp-hero-delay-4 { animation-delay: 320ms; }
 
 @keyframes dwp-panel-enter {
   from {
     opacity: 0;
-    transform: translateY(6px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+/* Futuristic subtle gradient shimmer for hero accent line */
+.dwp-gradient-line {
+  background: linear-gradient(90deg, #06B6D4, #2563EB, #06B6D4);
+  background-size: 200% 100%;
+  animation: dwp-line-flow 4s linear infinite;
+}
+
+@keyframes dwp-line-flow {
+  from { background-position: 0% 50%; }
+  to { background-position: 200% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dwp-reveal,
+  .dwp-hero-item {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .dwp-spotlight-card:hover {
+    transform: none;
+  }
+  .dwp-scan-beam::after,
+  .dwp-btn-sheen::after {
+    display: none;
   }
 }

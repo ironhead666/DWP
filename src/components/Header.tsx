@@ -89,7 +89,7 @@ export const Header: React.FC = () => {
           </Link>
           <Link
             to="/contact"
-            className="hidden sm:inline-flex items-center justify-center px-4 py-2 min-h-9 rounded-full bg-cyan-accent text-deep-navy hover:bg-electric-blue hover:text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-section"
+            className="dwp-btn-sheen hidden sm:inline-flex items-center justify-center px-4 py-2 min-h-9 rounded-full bg-cyan-accent text-deep-navy hover:bg-electric-blue hover:text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-section"
           >
             Start a Project
           </Link>
