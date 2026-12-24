@@ -1,8 +1,10 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Check, Layers, UserRound } from 'lucide-react';
 import { BrandMark } from '../components/BrandMark';
 import { DomainIcon } from '../components/DomainIcon';
+import { EnterpriseTelemetryWidget } from '../components/EnterpriseTelemetryWidget';
+import { HeroParticleMesh } from '../components/HeroParticleMesh';
 import { ImageWithFallback } from '../components/ImageWithFallback';
 import {
   AnimatedCounter,
@@ -26,6 +28,7 @@ import {
 } from '../lib/statusStyles';
 
 export const HomePage: React.FC = () => {
+  const heroRef = useRef<HTMLElement | null>(null);
   const { data: brand } = useBrandSettings();
   const { data: solutions = [] } = usePublicSolutions();
   const { data: applications = [] } = usePublicApplications();
@@ -34,8 +37,10 @@ export const HomePage: React.FC = () => {
   const { data: founder } = useFounderProfile();
   const { data: articles = [] } = usePublicArticles();
 
+  const coreMotto = brand?.tagline || 'Technology That Connects. Solutions That Transform.';
+
   usePageMeta(
-    brand?.seoDefaultTitle || 'DWP Solutions — Technology & Digital Solutions',
+    brand?.seoDefaultTitle || `DWP Solutions — ${coreMotto}`,
     brand?.seoDefaultDescription
   );
 
@@ -60,12 +65,13 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="panel-enter flex flex-col">
-      {/* HERO with Futuristic Ambient Grid & Aurora Orbs */}
-      <section className="relative overflow-hidden border-b border-dark-outline-variant/60">
+      {/* HERO with Interactive Futuristic Particle & Neon Glow Mesh */}
+      <section ref={heroRef} className="relative overflow-hidden border-b border-dark-outline-variant/60">
         <div
           aria-hidden="true"
-          className="dwp-cyber-grid absolute inset-0 pointer-events-none opacity-80"
+          className="dwp-cyber-grid absolute inset-0 pointer-events-none opacity-65"
         />
+        <HeroParticleMesh containerRef={heroRef} />
         <div
           aria-hidden="true"
           className="dwp-aurora-orb absolute -top-24 left-[12%] w-[380px] h-[380px] rounded-full bg-electric-blue/15 dark:bg-electric-blue/20 blur-3xl pointer-events-none"
@@ -78,20 +84,16 @@ export const HomePage: React.FC = () => {
         <div className="relative max-w-7xl w-full mx-auto px-4 md:px-6 pt-12 pb-16 lg:pt-20 lg:pb-24">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7 flex flex-col items-start gap-6">
-              <span className="dwp-hero-item dwp-hero-delay-1 font-mono text-xs text-info dark:text-cyan-accent border border-cyan-accent/35 bg-cyan-accent/10 backdrop-blur-sm px-3 py-1.5 rounded-md">
-                {brand?.positioning || 'Technology & Digital Solutions'}
+              <span className="dwp-hero-item dwp-hero-delay-1 font-mono text-xs uppercase tracking-[0.14em] text-info dark:text-cyan-accent border border-cyan-accent/35 bg-cyan-accent/10 backdrop-blur-sm px-3 py-1.5 rounded-md">
+                {brand?.brandName || 'DWP Solutions'}
               </span>
-              <h1 className="dwp-hero-item dwp-hero-delay-2 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.12] text-dark-on-surface">
-                {brand?.heroHeadline || 'Technology That Connects. Solutions That Transform.'}
+              <h1 className="dwp-hero-item dwp-hero-delay-2 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-dark-on-surface">
+                {coreMotto}
               </h1>
               <div
                 aria-hidden="true"
                 className="dwp-hero-item dwp-hero-delay-2 h-[2px] w-24 rounded-full dwp-gradient-line"
               />
-              <p className="dwp-hero-item dwp-hero-delay-3 text-base md:text-lg text-dark-on-surface-variant leading-relaxed max-w-2xl">
-                {brand?.heroDescription ||
-                  'DWP Solutions delivers digital technology concepts and solutions focused on enterprise systems, manufacturing operations, application development, and business process improvement.'}
-              </p>
               <div className="dwp-hero-item dwp-hero-delay-4 flex flex-wrap items-center gap-3 pt-1">
                 <Link
                   to="/solutions"
@@ -113,6 +115,9 @@ export const HomePage: React.FC = () => {
                   <UserRound className="w-4 h-4" />
                   <span>Meet the Founder</span>
                 </Link>
+              </div>
+              <div className="dwp-hero-item dwp-hero-delay-4 w-full pt-2">
+                <EnterpriseTelemetryWidget variant="compact" />
               </div>
             </div>
 
@@ -151,8 +156,8 @@ export const HomePage: React.FC = () => {
                 {/* Holographic Core Monogram */}
                 <div className="dwp-scan-beam relative z-10 w-36 h-36 sm:w-40 sm:h-40 rounded-2xl bg-dark-surface-container-low/90 backdrop-blur-md border border-cyan-accent/40 shadow-[0_0_40px_-8px_rgba(6,182,212,0.35)] flex flex-col items-center justify-center gap-2.5">
                   <BrandMark className="w-16 h-16 text-dark-on-surface" strokeWidth={2.5} />
-                  <span className="font-mono text-[11px] font-medium tracking-wider text-info dark:text-cyan-accent">
-                    DWP SYSTEMS
+                  <span className="font-mono text-[10px] font-semibold tracking-[0.14em] text-info dark:text-cyan-accent">
+                    DWP SOLUTIONS
                   </span>
                 </div>
 

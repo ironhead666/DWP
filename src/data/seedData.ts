@@ -13,15 +13,13 @@ export const SEED_BRAND_SETTINGS: Omit<BrandSettingsRecord, 'updatedAt'> = {
   id: 'default',
   brandName: 'DWP Solutions',
   tagline: 'Technology That Connects. Solutions That Transform.',
-  positioning: 'Technology & Digital Solutions',
+  positioning: 'DWP Solutions',
   heroHeadline: 'Technology That Connects. Solutions That Transform.',
-  heroDescription:
-    'DWP Solutions delivers digital technology concepts and solutions focused on enterprise systems, manufacturing operations, application development, and business process improvement.',
+  heroDescription: 'Technology That Connects. Solutions That Transform.',
   aboutSummary:
     'Founded by Dwi Prastanto, DWP Solutions serves as both a personal technology practice and an enterprise digital solutions platform — bridging core ERP infrastructure, plant-floor systems, and custom web applications with transparent scope and operational discipline.',
-  seoDefaultTitle: 'DWP Solutions — Technology & Digital Solutions',
-  seoDefaultDescription:
-    'DWP Solutions delivers digital technology concepts and solutions focused on enterprise systems, manufacturing operations, application development, and business process improvement.',
+  seoDefaultTitle: 'DWP Solutions — Technology That Connects. Solutions That Transform.',
+  seoDefaultDescription: 'DWP Solutions — Technology That Connects. Solutions That Transform.',
   footerCopyright: '© 2026 DWP Solutions · Dwi Prastanto. All Rights Reserved.',
 };
 

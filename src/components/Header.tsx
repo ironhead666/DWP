@@ -35,11 +35,21 @@ export const Header: React.FC = () => {
     return () => window.removeEventListener('keydown', onKey);
   }, [mobileOpen]);
 
+  const motto = brand?.tagline || 'Technology That Connects. Solutions That Transform.';
+
   return (
     <header className="sticky top-0 z-40 bg-dark-section/95 backdrop-blur-sm border-b border-dark-outline-variant">
+      <div className="border-b border-dark-outline-variant/60 bg-dark-surface-container-low/80">
+        <div className="max-w-7xl mx-auto px-4 md:px-6 h-7 flex items-center justify-center">
+          <p className="font-mono text-[10px] sm:text-[11px] font-medium tracking-[0.06em] text-info dark:text-cyan-accent truncate">
+            {motto}
+          </p>
+        </div>
+      </div>
       <div className="max-w-7xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
         <Link
           to="/"
+          title={`${brand?.brandName || 'DWP Solutions'} — ${motto}`}
           className="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent rounded-md shrink-0 whitespace-nowrap"
         >
           <span className="w-9 h-9 rounded-md bg-dark-surface-container border border-dark-outline-variant flex items-center justify-center text-dark-on-surface shrink-0">

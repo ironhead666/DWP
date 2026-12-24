@@ -26,6 +26,7 @@ import {
   Users,
 } from 'lucide-react';
 import { BrandMark } from '../../components/BrandMark';
+import { EnterpriseTelemetryWidget } from '../../components/EnterpriseTelemetryWidget';
 import { useAuth } from '../../contexts/AuthContext';
 import { useTheme } from '../../contexts/ThemeContext';
 import { useToast } from '../../contexts/ToastContext';
@@ -442,6 +443,8 @@ export const AdminPage: React.FC = () => {
                   </div>
                 ))}
               </div>
+
+              <EnterpriseTelemetryWidget variant="dashboard" />
 
               <div className="bg-dark-surface-container-low border border-dark-outline-variant rounded-xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="flex items-start gap-3">

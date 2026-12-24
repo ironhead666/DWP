@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
 import { DomainIcon } from '../components/DomainIcon';
+import { SapMesTopology } from '../components/SapMesTopology';
 import { usePageMeta, usePublicSolutions } from '../hooks/useCmsData';
 import { getAccentClasses } from '../lib/statusStyles';
 
@@ -78,6 +79,8 @@ export const SolutionsPage: React.FC = () => {
           </Link>
         ))}
       </div>
+
+      <SapMesTopology />
     </div>
   );
 };

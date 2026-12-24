@@ -352,6 +352,16 @@
   to { background-position: 200% 50%; }
 }
 
+.dwp-flow-dash {
+  stroke-dasharray: 6 6;
+  animation: dwp-dash-move 1.4s linear infinite;
+}
+
+@keyframes dwp-dash-move {
+  from { stroke-dashoffset: 24; }
+  to { stroke-dashoffset: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .dwp-reveal,
   .dwp-hero-item {
